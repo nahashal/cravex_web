@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F5F1E8;
+  color: #28362A;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Elegant Biscuit & Olive Card Style */
+.biscuit-card {
+  background: #FAF8F4;
+  border: 1px solid rgba(52, 70, 54, 0.12);
+  box-shadow: 0 4px 20px -2px rgba(40, 54, 42, 0.05);
+}
+
+.biscuit-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.biscuit-card-hover:hover {
+  background: #FFFFFF;
+  border-color: rgba(52, 70, 54, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -6px rgba(40, 54, 42, 0.1);
+}
+
+/* Olive Header Bar */
+.olive-header {
+  background: rgba(245, 241, 232, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(52, 70, 54, 0.12);
+}
+
+/* Elegant Buttons & Gradients */
+.olive-btn {
+  background: linear-gradient(135deg, #2D3A2E 0%, #425844 100%);
+  color: #FAF8F5;
+  box-shadow: 0 4px 14px rgba(45, 58, 46, 0.2);
+}
+
+.olive-btn:hover {
+  background: linear-gradient(135deg, #212C22 0%, #354737 100%);
+  box-shadow: 0 6px 20px rgba(45, 58, 46, 0.3);
+}
+
+.biscuit-badge {
+  background: #ECE5D6;
+  color: #2D3A2E;
+  border: 1px solid rgba(52, 70, 54, 0.15);
+}
+
+.olive-badge {
+  background: #E3E8E3;
+  color: #28362A;
+  border: 1px solid rgba(52, 70, 54, 0.2);
+}
+
+.olive-gradient-text {
+  background: linear-gradient(135deg, #243025 0%, #425844 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(236,229,214,0.4) 25%, rgba(196,209,197,0.5) 50%, rgba(236,229,214,0.4) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite;
+}
